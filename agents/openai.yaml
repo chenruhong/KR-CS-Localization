@@ -1,0 +1,4 @@
+interface:
+  display_name: "Korean Customer Service"
+  short_description: "Write concise, natural Korean customer-service replies"
+  default_prompt: "Use $kr-customer-service-korean. Treat the entire input as the intended customer-service message, directly reconstruct it as natural Korean 존댓말, preserve all facts and commitments, and output only ready-to-send Korean."
