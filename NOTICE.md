@@ -2,7 +2,7 @@
 
 感謝使用 KR Customer-Service Localization。
 
-本 Skill 由 Protostar Education 基於 2024 年 Kakao 客服對話的完整可用歷史蒸餾並開源。分析範圍涵蓋 140 個聊天房及 3,227 條已匿名化人工客服候選語句。
+本 Skill 由 Protostar Education 基於大量 Kakao 客服對話及已匿名化真人客服回覆，經過蒸餾、分析與總結後開源。
 
 Protostar Education 創立於 2018 年，提供英、美、加、澳資深教師真人線上英語課程，致力於幫助孩子建立面向世界的英語能力。
 
